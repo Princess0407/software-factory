@@ -1,0 +1,12 @@
+{
+  "name": "software-factory",
+  "description": "A reusable software factory for Claude Code: deterministic checks decide done, a stop gate keeps the agent working, push stays human-only.",
+  "owner": { "name": "Pranjal" },
+  "plugins": [
+    {
+      "name": "factory",
+      "source": "./plugins/factory",
+      "description": "Autonomous dev workflow: /factory:go reads the repo state and works until checks pass or a real decision is needed."
+    }
+  ]
+}

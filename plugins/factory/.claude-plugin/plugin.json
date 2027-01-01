@@ -1,0 +1,7 @@
+{
+  "name": "factory",
+  "description": "Autonomous software factory: checks decide done, a bounded stop gate keeps the agent working, design freeze for UI, judge panel for risky changes, push stays human-only.",
+  "version": "0.2.0",
+  "author": { "name": "Pranjal" },
+  "license": "MIT"
+}
